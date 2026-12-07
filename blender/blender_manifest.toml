@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "ae_blender_bridge"
+version = "1.0.0"
+name = "AE Blender Krutoi Bridge"
+tagline = "Sync Adobe After Effects timelines and previews with Blender"
+maintainer = "AE Blender Krutoi Bridge contributors"
+type = "add-on"
+blender_version_min = "5.2.0"
+platforms = ["windows-x64"]
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Exchange local timelines, camera reference images and renders"

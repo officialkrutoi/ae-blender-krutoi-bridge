@@ -1,0 +1,5 @@
+/core/target/
+/blender/*.dll
+__pycache__/
+*.pyc
+*.zip
