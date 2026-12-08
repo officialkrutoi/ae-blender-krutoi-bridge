@@ -1,9 +1,10 @@
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e649e497-6af7-474e-8ebd-a281ccd96580" />
-
-
 # AE Blender Krutoi Bridge
 
-Локальный мост для Windows x64. Панель After Effects написана на ExtendScript, вкладка Blender — на Python. Rust-ядро загружается как библиотека внутри Blender и рассчитывает привязку кадров, диапазоны рендера и цвета маркеров.
+ае бендер крутой синк таймлайнов +видно чё монтируешь или 3дшишь качаем кайфуем
+
+
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e649e497-6af7-474e-8ebd-a281ccd96580" />
+
 
 ## Установка
 
